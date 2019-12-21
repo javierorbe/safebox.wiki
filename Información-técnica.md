@@ -1,6 +1,6 @@
 ## Red
 
-![Diagrama de la conexión](https://i.imgur.com/vxP9bGT.png)
+![Diagrama de la conexión](https://i.imgur.com/ulZb1iK.png)
 
 ## Seguridad
 
